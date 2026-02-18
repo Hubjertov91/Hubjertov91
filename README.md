@@ -64,7 +64,7 @@ Developer Hubjertov = {
 ### 🐟 Szczupak OS
 **[Szczupak-OS](https://github.com/Hubjertov91/SzczupakOS)**
 
-> Prosty system operacyjny pisany w C i Assembly.
+> Simple 64 bit Operating System
 
 ![Stars](https://img.shields.io/github/stars/Hubjertov91/SzczupakOS?style=flat-square&color=ff6b6b)
 ![C](https://img.shields.io/badge/C-92.9%25-blue?style=flat-square)
