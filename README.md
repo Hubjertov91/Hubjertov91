@@ -8,8 +8,8 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Hubjertov91&color=ff6b6b&style=for-the-badge&label=PROFILE+VIEWS)
-![GitHub followers](https://img.shields.io/github/followers/Hubjertov91?style=for-the-badge&color=4ecdc4&labelColor=1a1a2e)
+![Profile Views](https://komarev.com/ghpvc/?username=Hubjertov&color=ff6b6b&style=for-the-badge&label=PROFILE+VIEWS)
+![GitHub followers](https://img.shields.io/github/followers/Hubjertov?style=for-the-badge&color=4ecdc4&labelColor=1a1a2e)
 
 </div>
 
@@ -64,12 +64,13 @@ Developer Hubjertov = {
 ### 🐟 Szczupak OS
 **[Szczupak-OS](https://github.com/Hubjertov91/SzczupakOS)**
 
-> 
+> Prosty system operacyjny pisany w C i Assembly.
 
-![Stars](https://img.shields.io/github/stars/Hubjertov/Szczupak-OS?style=flat-square&color=ff6b6b)
-![Language](https://img.shields.io/github/languages/top/Hubjertov/Szczupak-OS?style=flat-square&color=4ecdc4)
-
-</div>
+![Stars](https://img.shields.io/github/stars/Hubjertov91/SzczupakOS?style=flat-square&color=ff6b6b)
+![C](https://img.shields.io/badge/C-92.9%25-blue?style=flat-square)
+![Assembly](https://img.shields.io/badge/Assembly-4.0%25-red?style=flat-square)
+![Makefile](https://img.shields.io/badge/Makefile-2.8%25-green?style=flat-square)
+![Other](https://img.shields.io/badge/Other-0.3%25-lightgrey?style=flat-square)
 
 ---
 
